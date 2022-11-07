@@ -72,7 +72,7 @@
 **Volta a executar:** `docker unpause `
 
 
-## Dockerfile:
+## Dockerfile
 
 `ARG PORT=3000 (Argumento de tempo de build)`<br>
 `ENV $PORT (Argumento usado dentro do container)`<br>
