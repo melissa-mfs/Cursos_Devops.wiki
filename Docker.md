@@ -3,6 +3,7 @@
 
 **Dar acesso adm para o docker:** `sudo usermod -aG docker $USER`
 
+## Imagem
 
 **Baixa imagem:** `docker pull ubuntu`
 
@@ -20,9 +21,11 @@
 
 **Remover todas as images:** `docker rmi $(docker image ls -aq) --force`
  
+## Network
 
 **Criar network:** `docker network create --driver bridge minha-bridge`
 
+## Volume
 
 **Criar volume:** `docker volume create meu-volume`
 
@@ -32,6 +35,7 @@
 
 **Encontrando os volumes no root:** `cd /var/lib/docker/volumes`
 
+## Exibir
 
 **Exibe os containers em execusão:** `docker ps –a`
 
@@ -52,6 +56,8 @@
 
 **Mostrar como está o mapeamento de portas de um container em relação ao host:** `docker port b0e93e405db6`
 
+
+##Container
 
 **Inicia o container:** `docker start`
 
